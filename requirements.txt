@@ -1,0 +1,15 @@
+
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+matplotlib
+seaborn
+wordcloud
+jupyter
+ipykernel
+streamlit
+joblib
+beautifulsoup4
+requests
