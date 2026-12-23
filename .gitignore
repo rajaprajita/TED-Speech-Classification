@@ -1,20 +1,83 @@
-# Virtual environment
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Virtual Environment
+# ==============================
 venv/
 .venv/
+env/
+ENV/
 
-# Python cache
-__pycache__/
-*.pyc
-
-# Jupyter
+# ==============================
+# Jupyter Notebook
+# ==============================
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
-# Environment variables and secrets
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Python Testing / Cache
+# ==============================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Environment Variables
+# ==============================
 .env
+.env.*
+!.env.example
 
-# Trained model files
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+*.tmp
+*.bak
+
+# ==============================
+# Trained Model Files
+# ==============================
 *.joblib
 *.pkl
 
-# System files
-.DS_Store
+# Allow the final SVM pipeline
+!models/ted_speech_svm_pipeline.joblib
+
+# ==============================
+# Temporary Agent Runtime Files
+# ==============================
+.github/modernize/.runtime/
+
+# ==============================
+# Streamlit
+# ==============================
+.streamlit/secrets.toml
+
+# ==============================
+# Data (Keep project datasets)
+# ==============================
+# Do not ignore data/raw or data/processed
